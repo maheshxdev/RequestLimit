@@ -1,0 +1,6 @@
+@RequestLimit_HostAddress = http://localhost:5168
+
+GET {{RequestLimit_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
